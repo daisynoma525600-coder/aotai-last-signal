@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#172626"><meta name="description" content="鳌太：最后一格信号 · 多日虚构荒野生存游戏"><title>鳌太：最后一格信号</title><style>
+:root{color-scheme:dark;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:#e3ebdf;background:#101b1b;--ivory:#ede9dc;--ink:#23312e;--gold:#edbe7b;--muted:#a8beb2;--line:#3e574f;--green:#b5d0a7;--red:#e68f7d;--panel:#20322d}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 56% -20%,#3c5751,#121d1c 65%)}button{font:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible,a:focus-visible{outline:2px solid #efce91;outline-offset:3px}.shell{width:min(1180px,100%);margin:auto;padding:18px 26px 22px;min-height:100dvh;display:flex;flex-direction:column}header{display:flex;justify-content:space-between;align-items:center;margin:0 0 18px;gap:12px}.brand{display:flex;align-items:center;gap:13px}.mark{width:40px;height:40px;border:1px solid #74887c;border-radius:50%;display:grid;place-items:center;color:#e3bc83;font-size:25px;box-shadow:inset 0 0 20px #456053}.brand small{display:block;font-size:10px;letter-spacing:.2em;color:#b5c5b4}.brand h1{margin:3px 0 0;font-family:"Songti SC","SimSun",serif;font-size:clamp(20px,3vw,32px);letter-spacing:.07em;font-weight:700}.brand h1 span{font-size:.65em;font-weight:400;letter-spacing:.02em}.caps{font-size:12px;letter-spacing:.15em;font-weight:600;color:#b8cbb6}.dashboard{display:grid;grid-template-columns: minmax(0,43%) minmax(0,57%);gap:18px;align-items:start}.left,.right{min-width:0}.left{border:1px solid var(--line);border-radius:15px;background:#192922;overflow:hidden}.art{position:relative;aspect-ratio:1.32;overflow:hidden;background:#344b47}.art svg,.hero-art svg{width:100%;height:100%;display:block}.art .art-tag{position:absolute;bottom:0;left:0;right:0;padding:20px 16px 15px;background:linear-gradient(transparent,#10201cda);color:#f9e7c8;font:600 13px system-ui;letter-spacing:.1em}.weather{display:grid;grid-template-columns:38px 1fr auto;align-items:center;gap:12px;padding:13px 15px;border-bottom:1px solid var(--line);background:#243a31}.wicon{font-size:26px}.weatherText{font-weight:600}.weather small{font-size:12px;color:#b9cbbd}.badge{font-size:11px;letter-spacing:.03em;padding:5px 7px;border:1px solid #657e6b;border-radius:4px;color:#d8e3c9}.progress{padding:15px;border-bottom:1px solid var(--line)}#daytrack{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin-top:10px}.day{height:25px;display:grid;place-items:center;border:1px solid #4a6254;font-size:11px;color:#8ca391;border-radius:4px}.day.done{background:#52725a;color:#e9eedc}.day.current{background:#d4b47a;color:#1c3024;border-color:#edc98b;font-weight:700}.inventory{padding:15px;border-bottom:1px solid var(--line)}#pack{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:11px}.item{display:flex;flex-direction:column;gap:5px;align-items:center;text-align:center;padding:9px 4px;border:1px solid #405a4b;background:#20342a;border-radius:8px;min-height:72px}.item svg{height:30px;width:30px;stroke:#e5d4a2;color:#e5d4a2}.item b{font-size:12px;font-weight:500;color:#dbe5d3;line-height:1.25}.item small{font-size:11px;color:#a5b9a5}.item.inactive{opacity:.37}.party{padding:15px}.partyline{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:1.55;color:#cfdbca;margin-top:8px}.partyline .dot{border-radius:50%;background:#b1c5a7;width:8px;height:8px;flex:none;margin-top:5px}.right{background:var(--ivory);color:var(--ink);border-radius:15px;overflow:hidden;box-shadow:0 12px 40px #0003}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:14px 17px;border-bottom:1px solid #c9cebd;background:#e3e6d9}.stat{min-width:0}.statlabel{font-size:12px;font-weight:700;display:flex;justify-content:space-between;gap:4px;margin-bottom:6px;color:#455b4b}.meter{height:7px;background:#c5ccbb;border-radius:3px;overflow:hidden}.meter>span{height:100%;display:block;border-radius:3px;background:#668969;transition:width .35s}.meter>span.low{background:#ca6449}.stat.power .meter>span{background:#b38c4e}.stat.power .meter>span.low{background:#ca6449}.scene{padding:20px 22px 10px}.scene h2{font-family:"Songti SC","Noto Serif SC","SimSun",serif;font-size:clamp(25px,4vw,33px);font-weight:700;letter-spacing:.03em;line-height:1.3;margin:6px 0 10px}.scene .location{font-size:12px;color:#657660;font-weight:700;letter-spacing:.1em}.scene p{margin:10px 0;font-size:16px;line-height:1.76;text-wrap:pretty}.notice{display:flex;align-items:center;gap:8px;background:#c7d4bf;color:#314c39;border:1px solid #bbcbb3;padding:7px 10px;border-radius:7px;font-size:12px;margin-bottom:15px}.note{margin:15px 0 6px;padding:11px 13px;background:#dfd5be;color:#514a36;border-left:3px solid #b69a5b;font-size:13px;line-height:1.7;border-radius:0 7px 7px 0}.note strong{font-size:11px;font-weight:600;letter-spacing:.08em;display:block;margin-bottom:3px;color:#785e2e}.choices{padding:7px 22px 20px;display:flex;flex-direction:column;gap:8px}.choices .caps{color:#69775e;font-size:11px}.decision{border:1px solid #a4b39a;border-radius:9px;background:#f8f5eb;color:#24362b;font-size:16px;line-height:1.5;padding:12px 13px;display:flex;gap:10px;text-align:left;align-items:flex-start;min-height:47px;transition:background .18s,border .18s}.decision:hover{background:#dce6d5;border-color:#758f70}.decision span:first-child{font-size:12px;color:#f5e9c8;background:#526d52;border-radius:4px;min-width:23px;height:23px;display:grid;place-items:center;margin-top:1px}.decision:disabled{opacity:.45;cursor:not-allowed}.decision small{display:block;font-size:12px;color:#557156;margin-top:3px}.bottom{padding:10px 22px;background:#dce2d4;display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap}.subtle{color:#dce8d9;border:1px solid #53695b;background:#253a32;border-radius:7px;padding:8px 10px;font-size:13px;white-space:nowrap}.subtle:hover{background:#3f5949}.bottom .subtle{color:#3e5540;border-color:#abbba1;background:#e6ecdf}.bottom .subtle:hover{background:#cfdbc9}.primary{background:#cfab6e;color:#1b3023;border:1px solid #ebcd93;font-weight:700;padding:13px 18px;border-radius:8px;font-size:16px}.primary:hover{background:#eecb8c}.onboard{position:relative;display:grid;grid-template-columns:55% 45%;border:1px solid #5f7563;background:#20342b;border-radius:15px;overflow:hidden;min-height:490px}.hero-art{min-height:390px;position:relative}.introcopy{padding:38px 28px;align-self:center}.introcopy h2{font-family:"Songti SC","SimSun",serif;font-size:clamp(33px,5vw,49px);letter-spacing:.02em;line-height:1.3;margin:15px 0;color:#f6e7c1}.introcopy p{font-size:16px;line-height:1.75;color:#e0e6d3}.introcopy .fine{font-size:12px;color:#a9beaa}.introactions{display:flex;gap:8px;flex-wrap:wrap;margin:19px 0 14px}.ending{padding:15px 22px 24px}.ending h2{font-family:"Songti SC","SimSun",serif;font-size:30px;margin:6px 0 12px}.ending p{font-size:16px;line-height:1.8;margin:10px 0}.ending .caps{color:#6a785e}.ending .primary{width:100%;margin-top:14px}.ending .note{margin-bottom:10px}.ending .record{font-size:13px;color:#66745d}footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 1px 0;font-size:11px;color:#a9beac;line-height:1.6}footer .subtle{border:none;background:transparent;text-decoration:underline}dialog{width:min(680px,calc(100% - 20px));border:1px solid #627766;border-radius:13px;padding:22px;color:#e6eddd;background:#1e3028;max-height:85vh;overflow:auto}dialog::backdrop{background:#08130dcf}.modalhead{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;background:#1e3028;z-index:1}.modalhead h2{font-size:22px;margin:4px 0 16px}.modalhead .subtle{align-self:start}#modalBody{line-height:1.75;font-size:14px}#modalBody a{color:#d2dfb5}#modalBody .history{padding:10px 0;border-bottom:1px solid #496251}#modalBody .res{color:#ebc58e}.archivegrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.archivecard{border:1px solid #506c54;border-radius:8px;padding:11px;min-height:60px}.archivecard.locked{opacity:.5}.hidden{display:none!important}.grain{mix-blend-mode:soft-light}.flakes{animation:drift 5s linear infinite}.mist{animation:mist 8s ease-in-out infinite alternate}@keyframes drift{from{transform:translate(0,-16px)}to{transform:translate(-25px,32px)}}@keyframes mist{to{transform:translate(18px,0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:850px){.shell{padding:12px 12px 20px}.dashboard{grid-template-columns: 1fr;gap:12px}.left{display:grid;grid-template-columns:1fr 1fr}.left .art{grid-column:1/-1;aspect-ratio:1.8}.weather,.progress{grid-column:1/-1}.inventory,.party{padding:12px;border-bottom:0}.inventory{border-right:1px solid var(--line)}#pack{grid-template-columns:repeat(2,1fr)}.partyline{font-size:12px}.scene{padding:18px}.choices{padding:5px 18px 17px}.onboard{grid-template-columns:1fr;min-height:0}.hero-art{height:250px;min-height:0}.introcopy{padding:24px 20px}header{margin-bottom:12px}.brand h1 span{display:block;font-size:11px}.brand .mark{width:34px;height:34px}.caps{font-size:11px}.item{min-height:63px}.item svg{width:24px;height:24px}.item b{font-size:11px}.right{overflow:visible}.stats{position:sticky;top:0;z-index:5;border-radius:15px 15px 0 0}.bottom{border-radius:0 0 15px 15px}.weatherText,.weather small{font-size:12px}footer{flex-wrap:wrap}}@media(max-width:420px){.brand h1{font-size:23px}.scene p{font-size:16px}.left .art{aspect-ratio:1.9}.item{min-height:60px}#pack{gap:4px}.progress{padding:10px 12px}.weather{padding:8px 12px}#collection{font-size:12px}footer{font-size:11px}.day{height:22px}}
+
+</style></head>
+<body><main class="shell">
+<header><div class="brand"><div class="mark">▲</div><div><small>QINLING / FIELD NOTES</small><h1>鳌太<span>：最后一格信号</span></h1></div></div><button class="subtle" id="collection">结局档案 0/9</button></header>
+<section id="intro" class="onboard"><div id="introArt" class="hero-art"></div><div class="introcopy"><div class="caps">七天 · 一个背包 · 没有重来的现实</div><h2>五一前夜，<br>临时起意。</h2><p>你刷到一条鳌太线复盘视频。两小时后，几个网友在群里问：明天有人一起吗？车马上要发，距离你决定人生的旷野，还有最后一顿外卖。</p><p>你将亲自决定行程、带什么、怎样应付冻住的饮料、石海、野猪、失联山友和变天。所有数值与行进均是虚构机制，点选即可推进，不需要现实等待。</p><div class="introactions"><button id="start" class="primary">开始这次旅程</button><button id="resume" class="subtle hidden">继续上次旅程</button></div><p class="fine">离线分享版 · 单局约 8–12 分钟 · 9 个结局 · 自动存档 · 有真实事件灵感，非真实路线指南。鳌太线禁止违规穿越。</p></div></section>
+<section id="play" class="hidden"><div class="dashboard">
+<aside class="left"><div id="art" class="art"></div><div class="weather"><div id="weatherIcon" class="wicon"></div><div><div id="weatherText"></div><small id="clock"></small></div><div class="badge" id="signal"></div></div>
+<div class="progress"><div class="caps">旅程章节 · 非地理路线</div><div id="daytrack"></div></div>
+<div class="inventory"><div class="caps">PACK / 背包</div><div id="pack"></div></div>
+<div class="party"><div class="caps">同行者与线索</div><div id="party"></div></div>
+</aside>
+<article class="right"><div class="stats" id="stats"></div><div id="scene" class="scene" aria-live="polite"></div><div id="choices" class="choices"></div><div id="end" class="hidden"></div><div class="bottom"><button id="journal" class="subtle">行程记录</button><button id="restart" class="subtle">重新开始</button><button id="cover" class="subtle">保存退出</button></div></article>
+</div></section>
+<footer><span>虚构生存游戏 · 地名与真实事故背景参考，不提供坐标、轨迹、实地路线或规避管控方法。</span><button id="about" class="subtle">资料与创作说明</button></footer></main>
+<dialog id="modal"><div class="modalhead"><h2 id="modalTitle"></h2><button id="close" class="subtle">关闭</button></div><div id="modalBody"></div></dialog>
+<script>
+// Original illustrated scene cards, no real geographic map or traversal data.
+const palettes={
+ village:['#e1b58b','#9bb1a0','#d7ccb0','#617f70','#38614f','#233d35'],
+ forest:['#a2bcad','#657e70','#b7c8ae','#597f69','#365b48','#213b31'],
+ ridge:['#8aa5b4','#d9c7a6','#bac9c2','#749389','#4a665f','#273c37'],
+ stone:['#819ba0','#c5c5b9','#b0b6a7','#687a73','#4e615a','#34443f'],
+ camp:['#263d4d','#b09677','#7b8c82','#4e6663','#2d4a43','#20382e'],
+ snow:['#708796','#bac8cc','#dce4df','#839593','#5b7071','#293c40'],
+ valley:['#829c93','#bcc9a8','#95aea0','#537568','#2d5142','#283d36'],
+ lake:['#91bdc2','#e0ceb1','#a9c7c2','#6a897e','#365966','#243e43'],
+ dark:['#2c3d42','#697678','#7e9690','#3b5550','#25423b','#152b25'],
+ home:['#e5bf8f','#d9ba9e','#c8d0b6','#73917a','#4f7659','#294a39']
+};
+function prng(seed){let n=seed>>>0;return()=>{n=(n*1664525+1013904223)>>>0;return n/4294967296}}
+function art(theme='ridge',tag=''){let p=palettes[theme]||palettes.ridge,rand=prng(theme.split('').reduce((a,c)=>a+c.charCodeAt(0),19)),s='<svg viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sky'+theme+'" x2="0" y2="1"><stop stop-color="'+p[0]+'"/><stop offset="1" stop-color="'+p[1]+'"/></linearGradient><filter id="paper'+theme+'"><feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" stitchTiles="stitch" result="n"/><feColorMatrix type="saturate" values="0"/></filter></defs><rect width="640" height="460" fill="url(#sky'+theme+')"/>';
+const ranges=[{y:210,amp:100,col:p[2]},{y:268,amp:105,col:p[3]},{y:330,amp:85,col:p[4]}];for(let [i,g] of ranges.entries()){let pts=[[-50,g.y]];for(let x=-30;x<=700;x+=32+Math.floor(rand()*35))pts.push([x,g.y-rand()*g.amp]);pts.push([700,460],[-60,460]);s+='<polygon points="'+pts.map(x=>x.map(z=>z.toFixed(1)).join(',')).join(' ')+'" fill="'+g.col+'"/>';if(i===0){for(let j=2;j<pts.length-3;j+=3){let a=pts[j];s+='<path d="M'+(a[0]-19)+' '+(a[1]+37)+'L'+a[0]+' '+a[1]+'L'+(a[0]+22)+' '+(a[1]+29)+'L'+(a[0]+4)+' '+(a[1]+18)+'L'+(a[0]-5)+' '+(a[1]+27)+'Z" fill="#eaf0e6" opacity="'+(theme==='snow'?'.8':'.3')+'"/>'}}}
+if(theme==='lake'){s+='<path d="M0 341 Q145 287 304 315 T640 310 L640 460H0Z" fill="#2d6675"/><path d="M0 372Q185 320 352 361T640 350V460H0Z" fill="#4a8e91"/>';for(let i=0;i<13;i++){let y=342+rand()*104,x=rand()*640;s+='<path d="M'+x+' '+y+'h'+(30+rand()*100)+'" stroke="#d2e0d5" stroke-width="2" opacity=".45"/>'}s+='<path d="M500 330L545 304L580 329V367H500Z" fill="#d5bd91"/><path d="M491 333L542 292L589 330Z" fill="#4f4840"/><rect x="519" y="341" width="13" height="24" fill="#f6d592"/><rect x="549" y="342" width="14" height="11" fill="#f7d49a"/>'}
+else if(theme==='village'||theme==='home'){s+='<path d="M0 358 Q260 315 640 344V460H0Z" fill="#637e60"/><path d="M100 460Q300 380 405 351" stroke="#b3aa88" stroke-width="28" fill="none"/>';for(let i=0;i<5;i++){let x=45+i*99,y=318+rand()*38,w=49+rand()*20;s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="44" fill="#dbc2a1"/><path d="M'+(x-8)+' '+(y+4)+'l'+(w/2+8)+' -35l'+(w/2+8)+' 35Z" fill="#75473b"/><rect x="'+(x+12)+'" y="'+(y+17)+'" width="14" height="18" fill="#4b4c3e"/><rect x="'+(x+w-17)+'" y="'+(y+14)+'" width="10" height="10" fill="#f0d89e"/>'}}
+else if(theme==='forest'||theme==='valley'||theme==='dark'){s+='<path d="M0 358Q230 290 640 350V460H0" fill="'+p[5]+'"/>';for(let i=0;i<45;i++){let x=rand()*650,y=250+rand()*200,h=28+rand()*114,w=h*.29;let col=i%3===0?'#355243':i%3===1?'#244238':'#456553';s+='<g opacity="'+(.75+rand()*.25)+'"><path d="M'+x+' '+(y-h)+'L'+(x-w)+' '+(y-7)+'L'+(x+w)+' '+(y-7)+'Z" fill="'+col+'"/><rect x="'+(x-2)+'" y="'+(y-10)+'" width="4" height="15" fill="#28372f"/></g>'}if(theme==='valley'){s+='<path d="M349 286Q221 345 385 373T275 460H425Q528 391 397 359T349 286Z" fill="#9bbcba" opacity=".79"/>'}}
+else{s+='<path d="M0 360Q230 310 640 346V460H0" fill="'+p[5]+'"/>';if(theme==='stone'||theme==='snow'||theme==='ridge'){for(let i=0;i<74;i++){let y=315+rand()*155,x=rand()*660,w=10+rand()*Math.max(15,(y-250)/3),h=6+rand()*22;s+='<path d="M'+x+' '+y+'l'+w*.26+' '+(-h)+'l'+w*.65+' '+(-h*.1)+'l'+w*.27+' '+(h*.9)+'l'+(-w*.3)+' '+(h*.3)+'Z" fill="'+(theme==='snow'?['#c6d5d7','#9caeb1','#dce4e3'][i%3]:['#6d7a71','#53625a','#8a9187'][i%3])+'" stroke="'+p[5]+'" stroke-width=".5"/>'}}if(theme==='camp'){s+='<path d="M98 393L162 300 223 395Z" fill="#e3a35d" stroke="#604c32" stroke-width="3"/><path d="M162 300L185 395H134Z" fill="#4d583f"/><path d="M397 411L458 337 515 411Z" fill="#a7ae89" stroke="#536653" stroke-width="3"/><circle cx="162" cy="314" r="32" fill="#edb166" opacity=".12"/>'}}
+if(theme==='snow'||theme==='stone'||theme==='dark'){s+='<g class="mist" opacity=".22" stroke="#e6ece5" fill="none" stroke-linecap="round">';for(let j=0;j<6;j++){let y=70+j*58;s+='<path d="M-60 '+y+' Q200 '+(y-30)+' 400 '+(y+10)+'T700 '+y+'" stroke-width="'+(12+rand()*19)+'"/>'}s+='</g>'}if(theme==='snow'){s+='<g class="flakes" fill="#edf6f4" opacity=".67">';for(let j=0;j<90;j++)s+='<circle cx="'+rand()*680+'" cy="'+rand()*520+'" r="'+(.8+rand()*2)+'"/>';s+='</g>'}
+s+='<rect width="640" height="460" class="grain" filter="url(#paper'+theme+')" opacity=".10"/><g opacity=".5" stroke="#f4f2d3" fill="none" stroke-width="1.4"><path d="M22 52V22H52M588 22H618V52M22 408V438H52M588 438H618V408"/></g></svg>';
+return s+(tag?'<div class="art-tag">'+tag.replace(/[<>&]/g,'')+'</div>':'')}
+const icons={food:'<path d="M6 7h17l5 4v15H6z"/><path d="M6 12h22M10 17h12M10 21h8"/>',water:'<path d="M13 3h8v6l3 5v14H10V14l3-5z"/><path d="M10 19q6-4 14 0"/>',bull:'<rect x="9" y="4" width="16" height="25" rx="3"/><path d="M9 9h16M9 24h16M5 16h24M17 12l-4 6h8l-4 5"/>',cloth:'<path d="M8 8l6-5h6l6 5 4 8-6 3-2-5v15H12V14l-2 5-6-3z"/>',tent:'<path d="M3 27L17 5l14 22zM17 5v22M12 27l5-11 5 11"/>',phone:'<rect x="9" y="3" width="16" height="28" rx="3"/><path d="M13 7h8M14 26h6M13 15h9M21 11v8"/>',light:'<path d="M4 13h12v8H4zM16 12l7-4v18l-7-4M26 11l5-3M26 17h5M26 23l5 3"/>',kit:'<rect x="5" y="8" width="24" height="20" rx="4"/><path d="M12 8V4h10v4M17 13v11M11 19h12"/>',waste:'<path d="M7 9h20l-3 19H10zM4 9h26M12 8V4h10v4M15 14v9M20 14v9"/>'};
+function icon(key){return '<svg viewBox="0 0 34 34" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+icons[key]+'</svg>';}
+
+</script><script>
+'use strict';
+// Numerical resource changes are abstract game mechanics, never wilderness instructions.
+const SAVE='aotai-journey-v2',UNLOCK='aotai-journey-endings-v2';
+const init=()=>({id:'decision',day:0,E:90,H:90,P:92,F:7,W:6,B:2,flags:{},log:[],visited:[],end:null,step:0});
+const cap=(n)=>Math.max(0,Math.min(100,n));
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
+const set=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const opt=(text,next,fx={},reply='',hint='',need=null)=>({text,next,fx,reply,hint,need});
+const flags=(...f)=>({flags:f});
+const E={
+ home:{title:'烤肠线优秀毕业生',art:'home',text:'你回到城市，在公园里散了半小时步，买了一根烤肠。群里有人说已经出发。你把手机关了，认真吃完了自己那根。\n一周后你收到新闻推送，也收到队友的一条平安消息。你没有一张大雪山的照片，但你有的是下一次休假。',note:'人生旷野也可以位于小区楼下。没有必要为了一个网名把人生过成寻人启事。'},
+ walnut:{title:'核桃坪 · 下山了',art:'valley',text:'交通与通信恢复后，专业人员确认了你的情况。你终于从山区被带到安全地带。屏幕上积压的消息一下子全涌出来，连运营商发来的流量提醒都显得十分亲切。\n昔日的穿越计划没有完成。但这条未完成的路线换来了一个确定的事实：你还能回去。',note:'“提前下撤”在游戏里只占一行。在现实生活里，它可能值你未来几十年的全部剧情。'},
+ lake:{title:'大爷海 · 看见灯了',art:'lake',text:'你终于看见那片高山湖。对岸的小建筑灯亮着，像有人把一小片城市从山下端了上来。\n在这部故事里，值守与救援人员已经到场。你报出失联者的情况，接受了检查。然后你才发现，自己早就不知道该怎么哭了。\n你没有兴致打卡，连照片也没拍。',note:'大爷海不是某位大爷的微信昵称。它是一片湖。真正俗世的幸福，有时候就是人类建筑里的一盏电灯。'},
+ both:{title:'两张返程票',art:'lake',text:'救援人员根据你交代的线索完成搜寻。阿岑和那位陌生人都被专业人员找到，你也终于到了安全处。\n过了几个星期，阿岑来车站接你，手里拿着两听红牛。“常温的，”他说。你们都笑得很难看。',note:'成年人的友谊有多深，不看朋友圈合照，看有几次愿意承认“我也需要帮忙”。'},
+ witness:{title:'给陌生人留下一个名字',art:'home',text:'你获救后把沿途记录的遗留物线索交给警方。有人会按程序核验，你没有把照片发到网上。\n几周后，你收到消息：其中一条线索被纳入寻人工作。你不知道最后会有怎样的结果，却庆幸自己没有把一个人的最后一程当作素材。',note:'有人从山里带回打卡照，有人带回一条可能有用的线索。请尊重那些没能回来的人。'},
+ missed:{title:'与救援擦肩而过',art:'dark',text:'救援人员抵达先前约定的位置时，你已经离开。另一条搜索线索要到很久以后才被发现。\n后来你在医院睁眼，身上多了不少伤。医生问你最后记得什么，你说：“我以为我等不来了。”\n其他人的结果，仍需等待进一步搜寻。',note:'你急着抵达的地方，有可能恰好是别人刚刚离开的地方。许多悲剧不发生在“不努力”，而发生在双方都很努力。'},
+ flood:{title:'山谷里的第八天',art:'valley',text:'洪水和滑落让你滞留在山谷。体力越来越少，困境比你想象得漫长得多。最终你被搜救人员发现，经过治疗活了下来。\n后来你再听到雨声，会下意识想到岩石撞击的声音。',note:'吃过的苦并不能自动转化成勋章。有些苦的唯一用处，是提醒自己以后别再吃了。'},
+ waiting:{title:'原地的回声',art:'camp',text:'天空逐渐放晴。搜救人员找到你和等待在营地的同伴。他们看起来也疲惫极了。你第一次认真想过，山外有多少人为了这场临时起意而奔波。\n你低头跟着下山，一个字也没说。',note:'救援队不是游戏里无限刷新的NPC。能活着见到他们，也意味着有人替你的错误决定付出了时间和风险。'},
+ lost:{title:'最后一条未发送消息',art:'dark',text:'手机连最后一格光都熄了。你记得那条消息里写着：“妈，我可能晚点回去。”\n搜救持续进行，但直到故事结束，没有可以确认的消息传回。留给山外的人，是一场没有结束的等待。',note:'没有胜负面板能总结这件事。只剩下一句：本来可以不必如此。'}
+};
+const N={
+decision:{d:0,phase:'山下 · 出发前',title:'临时起意，出发？',art:'village',weather:'多云 · 山下有信号',icon:'⛅',signal:'信号稳定',text:['假期前夜，你在群里看见阿岑发的消息：有人组队，明天出发。几分钟前你本来在纠结周末吃什么。','你有一次普通徒步经验。对方说“我们不赶速度，问题不大”，但目的地是明令禁止违规穿越的鳌太线，天气预报也并不好。','你知道山不是一座公园，但又觉得视频看了这么多期，学费都白交了不太划算。'],note:'临时起意：一种常发生于家里很安全的时候的危险行为。提示：本游戏任何“进山”都是虚构，不提供通行方式。',choices:[
+opt('把计划取消，找一座合法开放的山。','@home',{},'你说不去了。群里的“强驴认证”与你无关。','正常人保底结局'),
+opt('临时跟队，今晚就收拾现有装备。','pack',{E:0,F:-2,W:-1,P:-8,flags:['impulse','team']},'阿岑把你拉进了三人群。','资源较少，开局更随意'),
+opt('原本有徒步训练和物资，但这次仍低估了秦岭；作为有准备的虚构角色开始。','pack',{E:7,F:1,W:1,P:4,flags:['planned','team']},'装备带来一点底气，但不等于通行证。','资源较多，背负同样更重')
+]},
+pack:{d:0,phase:'山下 · 最后一个便利店',title:'一个塞不下的背包',art:'village',weather:'夜里微雨',icon:'🌧',signal:'有信号',text:['你已经决定去，面前是保暖衣物、食物、帐篷、备用电源与一些想带的零碎东西。阿岑拿出两听红牛，神情像在分发保命神器。','所有背包都存在一个基本矛盾：每样东西都可能有用，但每样东西也都有重量。你只能决定这个虚构角色更加偏重哪方面。'],note:'户外界最成功的骗局之一：把罐装饮料塞进包里，就觉得自己押中了运动员的体质。',choices:[
+opt('保留保暖和避难物资，接受更重的背包。','forest',{H:12,E:-10,F:-1,flags:['dry','shelter','backup']},'备用衣物装好，你已经觉得自己像在搬家。','较强保温，体力开局少一些'),
+opt('偏重吃喝和电源，保暖备用少一件。','forest',{F:3,W:2,P:8,E:-5,flags:['shelter','backup']},'阿岑说你不是徒步，是搬家顺便旅游。','更多食物和电量'),
+opt('轻量化：少带备用物品，准备尽快走完。','forest',{E:8,F:-2,W:-1,H:-8,flags:['light']},'你的背包很轻，天气显然不打算对此作出响应。','体力占优，后备能力弱')
+]},
+forest:{d:1,phase:'林线附近 · 第一天',title:'众人还很有精神',art:'forest',weather:'林中潮湿，偶有小雨',icon:'🌲',signal:'信号变弱',text:['小说直接跳过具体入山过程：你们已经到了山区。最开始满眼都是树，碰上几个不同队伍。阿岑一直走在你前面，第三个人叫周宁，一个陌生的越野跑爱好者。','湿地里脚步逐渐沉重。到了休息时，阿岑说既然大家都还撑得住，不如少停一会儿。你已经开始觉得脚底在发烫。'],note:'开局所有人都是开朗健谈的社交达人。五公里之后的人生哲学可能只剩下“能坐着就别站着”。',choices:[
+opt('停下来检查脚和装备，吃一点东西。','ridge',{E:6,F:-1,W:-1,H:-4,flags:['rested']},'你们比预计晚了一些，但状态还好。','耗物资，保体力'),
+opt('跟上周宁的快节奏，暂时不吃不喝。','ridge',{E:-18,H:-2,flags:['fast']},'你把一段不说话的路当成了体能训练。','节约补给，迅速疲劳'),
+opt('队里有人已经走不舒服了，放弃行程，向安全管理方联系退出。','withdraw',{E:-6,flags:['reported']},'这已经不是赛事，你们不需要评分。','可能提前结束故事')
+]},
+ridge:{d:2,phase:'鳌山高山地貌 · 第二天',title:'红牛，全冻了',art:'ridge',weather:'大风，气温突降',icon:'🌬',signal:'无信号',text:['树林不见了，取而代之的是裸露的山梁与石块。远处的云仿佛一堵墙，由下向上推过来。','你摸出昨天的罐装红牛。两听都硬邦邦的，摇不出水声。阿岑举着它沉默了一会儿：“要不扔了？现在完全是负重。”','你发现自己连想喝口甜的东西都得看天气的脸色。'],note:'喝不到的红牛和暂时不能提现的存款很像：账面上很富有，但你眼下真的需要花钱。',choices:[
+opt('两听都留下，先当作暂时不能使用的物资。','waterhole',{E:-10,H:-7,flags:['bullkept']},'两听红牛被你重新塞回了包里。它们开始以一块砖的身份继续旅行。','保留道具，背负增加'),
+opt('只留一听，另一听交给愿意带的队友。','waterhole',{B:-1,E:-5,H:-7,flags:['bullshared']},'阿岑说他不知道什么时候会后悔这个决定。','不同的队员物资分配'),
+opt('把罐子丢在石头边，继续走。','waterhole',{B:-2,E:4,H:-9,flags:['litter']},'你减轻了很少的重量，却给山里留下了很长时间的垃圾。','立即减负；结局留下生态记录')
+]},
+waterhole:{d:2,phase:'水窝子营地 · 第二天傍晚',title:'营地出现第四个人',art:'camp',weather:'雨夹雪 · 帐篷外风响',icon:'🌨',signal:'无信号',text:['来到故事中的水窝子营地，你看见一个没跟队的男人，叫老许。鞋带解开，脚踝肿得厉害。','他说自己走慢了，另外几个人可能以为他已经到了前面。帐篷是别人的，他的食物也不够。周宁问：“我们本来就没约好同行，管了以后怎么走？”','你现在需要选择，把一部分有限物资花在陌生人身上，还是保存自己的状态。'],note:'年轻时总想着多交朋友。遇到所有人都背着自己的口粮、还没有外卖的时候，交友才算进入了专业级考试。',choices:[
+opt('把一份食物和水分给老许，商量让大家一起停止冒进。','camp2800',{F:-2,W:-1,E:-7,H:-3,flags:['friend','helped','located']},'两个人扶着他在安全处休息。','消耗物资，增加同伴线索'),
+opt('请周宁帮忙记录老许情况并联络专业救援，自己不单独搬动伤者。','camp2800',{P:-8,E:-4,H:-5,flags:['reported','located']},'他同意留下准确情况，不贸然搬动老许。','少消耗口粮，留下救援线索'),
+opt('拒绝变化原计划，告诉他在此等人，然后继续。','camp2800',{E:-8,H:-6,flags:['leftstranger','located']},'你回头看了一眼。他正低头系鞋带。','保留物资，陌生人后续不明')
+]},
+camp2800:{d:3,phase:'2800营地 · 第三天',title:'一场关于下撤的争论',art:'camp',weather:'雨雪持续，近处沟道涨水',icon:'🌧',signal:'通信不稳',text:s=>['周宁坚持继续：“前几天走的路不能白走。”阿岑却说已经感觉不对。你们到了故事中的2800营地。',s.flags.helped?'老许的伤脚已经无法支持长距离移动。':'营地另一队说看见了受伤的陌生人，可能就是老许。','有人提起核桃坪，有人把白云峡当作更短的选择，也有人坚持只有到大爷海才能找到人。这些地名对你来说本该是有用信息，但雨雪已经让任何旧计划都变得不可靠。','现在你们必须改变计划。'],note:'传说中的“差一点就走完了”，在山上经常翻译成“我不能接受我的沉没成本”。',choices:[
+opt('优先尝试由安全管理和救援人员指导的撤离；进入核桃坪故事支线。','withdraw',{E:-7,H:-4,flags:['reported','plannedexit']},'你退出了原来的穿越计划。','天气可能改变撤离结局'),
+opt('接受白云峡捷径的提议，赌下山更容易。','gorge',{E:-12,H:-9,W:-1,flags:['shortcut']},'你很快发现，这个选择需要付出代价。','这是危险支线，不是现实路线'),
+opt('留在营地，保留物资和准确行踪，等待救援。','waiting',{F:-1,H:3,P:-10,flags:['reported','waiting','located']},'你重新报告人员与状况，决定等待。','等待本身也消耗食物与时间'),
+opt('阿岑说继续找大爷海的救援线索；你跟他前往下一段虚构山梁。','stone',{E:-12,H:-11,F:-1,W:-1,flags:['forward']},'你和阿岑重新站在雪里。','长线支线：物资考验')
+]},
+withdraw:{d:3,phase:'核桃坪支线 · 第三天',title:'计划被水打断了',art:'valley',weather:'雨势加重，河水浑浊',icon:'🌊',signal:'断续',text:['小说将撤离过程压缩到一个受困情境。水声大到你无法听清身边的人讲话。曾经以为能走出去的地方，现在完全变了样。','有人提议继续向前，有人主张停止并求救。你忽然意识到，就算是“下撤”本身，也并不等于安全。','林边一顶旧帐篷在风里摇晃。你留意到附近可能有重要物件。'],note:'山洪对人类的时间观念没有兴趣。你看着手表上的“马上就到”，它只负责按自己的节奏涨水。',choices:[
+opt('不尝试穿过危险水域，停下来报告并等待专业协助。','oldtent',{E:-5,P:-8,W:-1,flags:['reported','waiting','plannedexit']},'你们迟迟没有走，但至少不会把风险变得更大。'),
+opt('往无法确认安全的沟谷继续赶路。','gorge',{E:-18,H:-13,flags:['shortcut','flooded']},'水声越来越近了。','资源损耗较大'),
+opt('向已知安全处求助、撤回等待。','waiting',{E:-9,H:-4,F:-1,flags:['reported','waiting','located']},'你退回能暂时避险的地方。')
+]},
+gorge:{d:4,phase:'白云峡支线 · 第四天',title:'你以为谷底比较暖',art:'valley',weather:'湿冷 · 林下水声很大',icon:'🌧',signal:'无信号',text:['你没有找到预想中的平坦地面。脚下是堆满落叶的湿岩，雨水冲得视线混乱。','周宁不再说“快了”。你已经掉过一次东西，鞋里都是水，听到声音也弄不清是风还是动物。','有一小丛看起来鲜艳的浆果。有人说能吃，但谁都不能确定。远处还有黑影。'],note:'白云峡在想象里可能是白云和峡谷。到了故事现场，你发现名称并不包含任何服务承诺。',choices:[
+opt('不尝试陌生浆果，保留剩余食物，停止危险移动。','boar',{E:-7,H:-5,flags:['halted']},'你宁愿忍一会儿，也不想赌食物安全。'),
+opt('饥饿使你试图靠陌生浆果充饥。','boar',{E:-19,H:-5,flags:['sick']},'你不久之后胃里非常不舒服。','未知食物带来额外风险'),
+opt('脚下一滑，跌倒后尝试自行继续。','boar',{E:-20,H:-12,flags:['injured','flooded']},'你的手腕动一下就疼。','损伤影响以后行动')
+]},
+oldtent:{d:4,phase:'核桃坪 · 林间旧帐篷',title:'帐篷里没有回答',art:'forest',weather:'阴，潮湿',icon:'☁',signal:'断续',text:['靠近能够安全观察的位置时，你看见一顶早已废弃的帐篷。拉链半开，周围有一只鞋和疑似人体遗留物。你没有看到活动迹象。','阿岑说，这可能是搜救人员还不知道的线索。他的声音很低，你们谁都不想往下说。','你有三种处理方式。'],note:'如果哪天网上的“人类碎片”成为现实，就不要让它只剩下一种网络表达。',choices:[
+opt('不触碰，记下可辨认特征，交由警方或搜救人员处理。','boar',{P:-8,flags:['evidence','reported']},'你在手机备忘录里只写下必要的信息。','新增可移交线索'),
+opt('在保障自己安全的前提下离开，记得报告发现过异常。','boar',{flags:['reported']},'你没有把恐惧当成围观的理由。'),
+opt('好奇拿走一件物品，想以后研究。','boar',{E:-4,P:-5,flags:['tampered']},'阿岑拦住了你。你才想到遗留物可能对搜救很重要。','影响最终记录')
+]},
+boar:{d:4,phase:'林中遭遇 · 第四天暮色',title:'你们碰见了野猪',art:'dark',weather:'微雨，天色暗了',icon:'🌑',signal:'无信号',text:['林边响起很重的窸窣声，一团黑影正拱着地面。野猪。你想象过在山里遇见鸟、漂亮的松林、野花，唯独没想过自己会和一头猪隔着一片灌木互相观察。','你背包里还有一些食物。它没有冲过来，但停下了动作。','你需要在不让局面升级的前提下继续这段故事。'],note:'猪看见你时的表情比你看见猪时冷静。没有必要跟它在人类尊严方面一较高下。',choices:[
+opt('不喂食、不接近，避免冲突。','aftervalley',{E:-6,H:-3},'过了一段时间，黑影消失了。','花时间和体力避开'),
+opt('扔出食物，希望它被吸引走。','aftervalley',{F:-1,E:-9,flags:['animal']},'场面反而更紧张，你后悔引起它注意。','消耗口粮，可能引来关注',s=>s.F>0),
+opt('慌乱跑开，途中摔了一跤。','aftervalley',{E:-17,H:-5,flags:['injured']},'你听到自己摔在落叶上的声音。')
+]},
+aftervalley:{d:5,phase:'雨后的山谷 · 第五天',title:'现在不是逞强的时候',art:'valley',weather:'冷雨渐停',icon:'🌫',signal:'可能恢复',text:s=>[s.flags.shortcut?'白云峡支线的行动完全超出你的预期。走错了、摔伤、在山谷滞留，原计划早已失效。':'你终于离开那段令人不安的林地。你只能在原地等待专业人员确认下一步。','食物与身体状态已经不是山下的你所能想象的。阿岑说，至少要让别人知道你们现在的处境。','你们不知道是否有人已经收到了报警，只能处理眼前这一次决定。'],note:'越是焦虑越想马上干点什么。但忙碌有时只是焦虑给自己安排的一份临时工作。',choices:[
+opt('尝试报告受困情况，保持可被搜寻的状态。','@valleyresolve',{P:-10,flags:['reported','waiting']},'这一次你把无法行动的情况说得非常清楚。','转入山谷救援判定'),
+opt('暂时减少消耗，等待已经联络的救援人员。','@valleyresolve',{F:-1,H:3,flags:['waiting']},'你坐下来，终于不再讨价还价。','结果取决于此前是否报告与物资'),
+opt('再赌一次，单独继续。','@valleyresolve',{E:-20,H:-15,flags:['reckless','shortcut']},'你发现体力没有办法靠情书或者意志力充值。')
+]},
+waiting:{d:4,phase:'2800营地 · 第四天',title:'等待是另一种漫长',art:'camp',weather:'风雪，营地难以移动',icon:'❄',signal:'间歇性',text:['你们说好了在此等待，但帐篷一夜没停过拍打声。周宁把手机拿出来看了一次又一次，仿佛救援方会因为他刷新得多而来得更快。','阿岑说想给家里打个电话。陌生山友的消息又让你担心，救援似乎还没到。','有人开始改口，说不如自己找出去的机会。你要怎么做？'],note:'“原地等待”听起来像不需要成本的选项。直到发现原地的每一秒都需要吃喝、保温和熬住那种没人来的感觉。',choices:[
+opt('遵守和救援人员约定的等待方案，控制资源消耗。','waitlong',{F:-1,W:-1,H:-3,flags:['reported','waiting','located']},'你们没有擅自改变等待地点。'),
+opt('尽可能用剩余电量把同伴情况补报，再等。','waitlong',{P:-12,E:-5,F:-1,flags:['reported','located','waiting']},'信息比任何打卡照都重要。'),
+opt('不再等了，改变原定位置，自己走。','stone',{E:-12,H:-7,F:-1,flags:['moved','forward']},'这是一个后来会影响搜救的决定。','可能与搜救队错过')
+]},
+waitlong:{d:5,phase:'营地 · 第五天',title:'充电宝也罢工了',art:'snow',weather:'降雪未停',icon:'❄',signal:'弱信号',text:s=>['天亮后手机电池掉得飞快。你掏出充电宝，发现它不听使唤。',s.flags.dry?'备用保暖衣物还没有完全失去作用。你庆幸自己出发前没有把它留在家里。':'备用保暖衣物不够，身上的湿冷越来越明显。','阿岑问：“还有没有什么可以吃的？我们是不是快等不起了？”'],note:'手机电量百分比曾经只用于决定是否外出买奶茶。现在它成了全队最不愿意看的财务报表。',choices:[
+opt('使用剩余备用物资，保留必要通信，继续等待。','@waitresolve',{P:-8,F:-1,H:5,flags:['waiting','reported']},'你把等待当作一个有明确目标的行动。'),
+opt('把最后的进食机会留给身体更差的同行者。','@waitresolve',{F:-2,E:-9,flags:['helped','waiting']},'大家重新分配剩下的东西。','会牺牲自己的体力',s=>s.F>=2),
+opt('选择离开已约定的地方。','whiteout',{E:-15,H:-13,flags:['moved','forward']},'你离开后，营地又空了一个位置。')
+]},
+stone:{d:4,phase:'山梁石海 · 第四天',title:'今天不知道摔了多少次',art:'stone',weather:'浓雾与雨夹雪',icon:'🌫',signal:'无信号',text:s=>['石海看起来很宏伟。真正进入就发现，每块石头都像专门为了让人失去重心而摆在那里。你们开始按自己的节奏走，队伍逐渐被拉开。',s.flags.bullkept?'罐装红牛还在。它们终于有一点晃动，但你不确定之后还会不会再冻住。':'背包比昨天轻，但这是暂时的。你仍能感觉到每一步的疲劳。','岩缝里出现一团褪色的布料和不能确认来源的骨片。'],note:'人在平地上从来没有认真感谢过柏油路。此时你愿意尊称所有市政道路工程师为老师。',choices:[
+opt('记录线索，不碰遗留物，停下与同伴重新确认状态。','stranger',{P:-6,E:-8,H:-5,flags:['evidence','regrouped']},'你把阿岑叫了回来。'),
+opt('不靠近遗留物，抓紧恢复队伍的联系。','stranger',{E:-7,H:-6,flags:['regrouped']},'你们这次没有再拉开太远。'),
+opt('加速翻过石海，不愿浪费剩余时间。','stranger',{E:-18,H:-10,flags:['fast']},'阿岑的脚步声越来越远。')
+]},
+stranger:{d:5,phase:'南天门 · 第五天（故事化片段）',title:'路上坐着一个人',art:'snow',weather:'大风，能见度变化',icon:'❄',signal:'信号断续',text:['前方有个裹着衣物的男人，叫梁叔。他很虚弱，食物差不多吃完了，已经等不到自己的同伴。阿岑停下来。','你想起之前在水窝子遇到的老许。现在山里竟然有不止一个需要帮助的人，而你的背包也快见底。','继续原计划、取消行程联系救援、把物资留下来——它们并不是完全互斥的，但每一样都需要你付出时间和体力。'],note:'平时遇到陌生人，你最多帮他拍张照。山上遇到陌生人，你可能要面对这辈子最难处理的一次社交请求。',choices:[
+opt('分出食品和备用物资，停止危险行动，把梁叔的情况与准确线索传给救援方。','whiteout',{F:-2,W:-1,H:-3,E:-8,P:-8,flags:['helped2','reported','located','leftinfo']},'梁叔握着你的手，重复了一遍他的名字。','救援义务与资源损耗',s=>s.F>=2&&s.W>=1),
+opt('先确认梁叔情况，不强行移动伤者，记录求救线索，和同伴一起寻求专业救援。','whiteout',{E:-8,H:-5,P:-10,flags:['reported','located','leftinfo']},'你反复告诉他，按专业人员说的做。','不送物资，但明确线索'),
+opt('把可以使用的红牛留给他，其他物资自己保留并报告求救。','whiteout',{B:-1,E:-7,P:-8,H:-6,flags:['helped2','reported','located','leftinfo']},'梁叔没有立刻喝。你把罐子放在他伸手能及的地方。','特定道具分支；不是现实补给建议',s=>s.B>0&&s.flags.bullkept),
+opt('不再额外停留，告诉他你们会记住这里。','whiteout',{E:-6,H:-7,flags:['leftstranger','located']},'你走出了很远，还是频频回头。','保留资源，但后续救援信息不足')
+]},
+whiteout:{d:6,phase:'高山风雪 · 第六天',title:'昨天的你看起来很陌生',art:'snow',weather:'暴雪与浓雾',icon:'🌨',signal:'几乎断绝',text:s=>['云一层层盖过来，阿岑的灯时隐时现。你刚开始怀疑那远处的影子是某个人，后来发现自己已经很难判断什么是真的。',s.flags.dry?'你还有一点备用防寒物资，至少可以把“忍一忍”换成一件真实的东西。':'身上的衣物潮湿，你突然觉得热了一下，下一秒又冷。你想起失温的报道。','你们能停下来，也能赌前方还有人。但这次不存在毫发无损的选项。'],note:'主角光环不能挡风，精神胜利法也不能保温。你终于开始理解什么叫物质决定意识。',choices:[
+opt('停在能暂避风雪的地方，维持联络，等候天气和救援。','missing',{E:6,H:14,F:-1,W:-1,flags:['reported','halted']},'你接受了必须慢下来这个事实。','保温与休息，额外消耗食物'),
+opt('动用备用防寒物资，和同行者一起做下一步决定。','missing',{E:-4,H:20,F:-1,flags:['dryused','regrouped','reported']},'你把留了好久的备用物资用掉了。','需要先前带过防寒物资',s=>s.flags.dry&&!s.flags.dryused),
+opt('趁着还有体力，贸然抢进度。','missing',{E:-20,H:-14,F:-1,flags:['reckless','fast']},'你已经完全没法准确估计自己消耗了多少。','风险升高')
+]},
+missing:{d:6,phase:'风雪过后 · 第六天夜里',title:'他们去了哪里？',art:'dark',weather:'风仍在吹',icon:'🌬',signal:'无信号',text:s=>[s.flags.moved?'你想起自己离开过约定的等待地点，不知道搜救人员是否已经到过那里。':'你与阿岑在雾中一度分开。你不知道他正在自己寻找你，还是停在原地。','梁叔的情况也让你牵挂。救人意味着什么？回头只是一个动作，真正的问题是你已经没有足够资源处理两场意外。','你这次留下的消息，可能决定别人到底在哪里找你。'],note:'人生的目标早已从“我要穿越”变成“我还得回去”。这个转变不需要颁奖典礼。',choices:[
+opt('保留失联者线索，向专业人员报告，不单独进入危险区域。','lake',{P:-8,E:-8,H:-6,flags:['reported','located','regrouped']},'你把每个尚未确定的人都列进信息里。','保留救援线索'),
+opt('停止继续穿越，留在原处等待搜救。','@waitresolve',{F:-1,H:5,flags:['reported','waiting','located']},'你没有把等待理解成失败。'),
+opt('再次独自回头冒险寻找。','lake',{E:-17,H:-12,flags:['reckless','returnsearch']},'你不能确定自己有没有真的找到对方。','消耗体力；可能增加救援负担')
+]},
+lake:{d:7,phase:'大爷海 · 第七天',title:'终于有一盏灯了',art:'lake',weather:'雾散一些，空气清冷',icon:'🌤',signal:'本故事中通信恢复',text:s=>['你终于看见水。那片水不是什么天际的幻影，是高山湖大爷海。眼前建筑的灯光让你想哭。','在这个虚构的事故中，已经有值守与救援人员到场。你们可以停止冒险，接受专业救助。',s.flags.evidence?'你还保留着疑似遗留物的线索，需要交给专业人员。':'你记得山中那些还没有回音的人，也记得自己遇过的困难。','你可以带到救援人员面前的，是尽可能准确的事实，不是你希望发生的结果。'],note:'恭喜，终于遇见不需要登山杖就能正常站着说话的人。大爷海本身是地名，不是爷爷真的派来接你。现实中此地属于受管控环境，不能据此保证获救。',choices:[
+opt('接受救助，说明沿途失联者、遇险者与所有可靠线索。','@lakeresolve',{flags:['reported','located']},'你把信息交给了他们，其他事情由专业人员处理。'),
+opt('提交你记录的疑似遗留物线索，保护当事人隐私。','@lakeresolve',{flags:['reported','located']},'你没把它变成自拍背景。','需要曾记录过遗留物',s=>s.flags.evidence),
+opt('先接受救助，等状况稳定后据实补充信息。','@lakeresolve',{},'你终于可以承认自己已经非常累。')
+]}
+};
+function effect(s,fx){
+ for(const k of ['E','H','P','F','W','B']){if(fx[k]===undefined)continue;let v=s[k]+fx[k];if((k==='F'||k==='W')&&v<0){s.E=cap(s.E+v*9);s.H=cap(s.H+v*3)}s[k]=['E','H','P'].includes(k)?cap(v):Math.max(0,Math.min(12,v))}
+ for(let f of fx.flags||[])s.flags[f]=true;
+}
+function fatal(s){return s.E<=0||s.H<=0}
+function outcome(s,next){
+ if(next==='@home')return 'home';
+ if(fatal(s)){
+  if(s.flags.reported&&s.flags.moved)return 'missed';
+  if(s.flags.reported&&s.flags.shortcut)return 'flood';
+  if(s.flags.reported&&s.flags.waiting&&s.flags.located)return 'waiting';
+  return 'lost';
+ }
+ if(next==='@valleyresolve'){
+  if(s.flags.shortcut){if(s.flags.reported&&!s.flags.reckless)return 'flood';if(s.flags.reported&&s.E>18&&s.H>18)return 'flood';return 'lost'}
+  if(s.flags.evidence&&s.flags.reported)return 'witness';
+  if(s.flags.reported&&s.flags.waiting)return 'walnut';return 'lost';
+ }
+ if(next==='@waitresolve'){
+  if(s.flags.moved)return s.flags.reported?'missed':'lost';
+  if(s.flags.reported&&s.flags.located)return 'waiting';
+  if(s.flags.reported)return 'walnut';
+  return 'lost';
+ }
+ if(next==='@lakeresolve'){
+  if(s.flags.moved)return 'missed';
+  if(s.flags.evidence&&s.flags.reported)return 'witness';
+  if(s.flags.helped&&s.flags.helped2&&s.flags.reported&&!s.flags.reckless)return 'both';
+  return 'lake';
+ }
+ return null;
+}
+function transition(s,i){
+ const n=N[s.id],c=n.choices[i];if(!c||c.need&&!c.need(s)||s.end)return null;
+ const t=JSON.parse(JSON.stringify(s));let before={E:t.E,H:t.H,P:t.P,F:t.F,W:t.W,B:t.B};
+ effect(t,c.fx);t.step++;let o=outcome(t,c.next);t.log.push({day:n.d,place:n.phase,title:n.title,choice:c.text,reply:c.reply,delta:Object.fromEntries(Object.keys(before).map(k=>[k,t[k]-before[k]]))});
+ if(o){t.end=o;return t}
+ if(c.next.startsWith('@'))throw Error('未定义结局 '+c.next);
+ if(!N[c.next])throw Error('未定义场景 '+c.next);
+ t.id=c.next;t.day=Math.max(t.day,N[t.id].d);t.visited.push(t.id);return t;
+}
+let state=init();let archive=new Set(get(UNLOCK,[]));const $=id=>document.getElementById(id);
+function el(tag,cls,txt){let e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function showCollection(){$('collection').textContent='结局档案 '+archive.size+'/9'}
+function showCover(){$('intro').classList.remove('hidden');$('play').classList.add('hidden');const sv=get(SAVE,null);$('resume').classList.toggle('hidden',!(sv&&N[sv.id]&&!sv.end&&sv.step>0));showCollection();window.scrollTo({top:0,behavior:'auto'})}
+function begin(resume){const sv=get(SAVE,null);state=resume&&sv&&N[sv.id]?sv:init();if(!state.visited.length)state.visited.push(state.id);set(SAVE,state);$('intro').classList.add('hidden');$('play').classList.remove('hidden');render();window.scrollTo({top:0,behavior:'auto'});}
+const statNames={E:'体力',H:'余温',P:'电量',F:'食物',W:'饮水',B:'红牛'};
+function stats(){let box=$('stats');box.replaceChildren();for(let [k,cls] of [['E',''],['H',''],['P','power']]){let d=el('div','stat '+cls),lab=el('div','statlabel');lab.append(el('span','',statNames[k]),el('span','',state[k]+'%'));let m=el('div','meter'),bar=el('span',state[k]<30?'low':'');bar.style.width=state[k]+'%';m.append(bar);d.append(lab,m);box.append(d)}}
+function drawPack(){let box=$('pack');box.replaceChildren();const items=[['food','食物',state.F+'份',state.F>0],['water','饮水',state.W+'份',state.W>0],['bull','红牛',state.B+'听'+(state.day>=2&&state.B>0?(state.day<=4?' · 冻':' · 状态不明'):''),state.B>0],['cloth','备用保暖',state.flags.dryused?'已用':state.flags.dry?'有':'不足',state.flags.dry&&!state.flags.dryused],['tent','避难物资',state.flags.shelter?'有':'有限',state.flags.shelter],['phone','备用电源',state.flags.backup?'有':'无备用',state.flags.backup],['light','头灯','随身',true],['kit','救援线索',state.flags.evidence?'遗留物':state.flags.located?'有':'未记录',state.flags.evidence||state.flags.located],['waste','遗留垃圾',state.flags.litter?'有':'无',!state.flags.litter]];
+ for(let [id,name,count,active] of items){const d=el('div','item'+(!active?' inactive':''));let ico=el('span');ico.innerHTML=icon(id);d.append(ico,el('b','',name),el('small','',count));box.append(d)}
+}
+function drawParty(){let box=$('party');box.replaceChildren();let ls=[state.flags.team?'阿岑 · 同行队友':'阿岑 · 群友',state.day>=1?'周宁 · 队员':null,state.day>=2?(state.flags.helped?'老许 · 曾给物资':state.flags.located?'老许 · 有遇险线索':'老许 · 情况待定'):null,state.flags.leftinfo?'梁叔 · 已留求助线索':null,state.flags.reported?'已尝试对外联络／求援':null,state.flags.moved?'⚠ 改变过等待地点':null,state.flags.evidence?'疑似遗留物 · 已记录':null];
+ if(!ls.filter(Boolean).length)ls=['尚未出发'];for(let s of ls.filter(Boolean)){let row=el('div','partyline');row.append(el('span','dot'),el('span','',s));box.append(row)}
+}
+function showDay(){let d=$('daytrack');d.replaceChildren();for(let i=0;i<=7;i++){let z=el('span','day '+(i===state.day?'current':i<state.day?'done':''),i===0?'山下':'D'+i);d.append(z)}}
+function summarize(diff){let arr=[];for(let k of ['E','H','P','F','W','B']){let v=diff[k];if(v)arr.push(statNames[k]+(v>0?' +':' ')+v+(k==='E'||k==='H'||k==='P'?'%':''));}return arr.join(' · ')||'物资没有变化'}
+function noteBlock(t){let n=el('div','note');n.append(el('strong','','GAGA 的山外小字'),document.createTextNode(t));return n}
+function render(){
+ let n=N[state.id];let end=state.end?E[state.end]:null;let theme=end?end.art:n.art;
+ $('art').innerHTML=art(theme,end?'归途档案':n.phase.replace(/ · .*/,''));
+ $('weatherIcon').textContent=end?'▣':n.icon;$('weatherText').textContent=end?'故事结束':n.weather;$('clock').textContent=state.day===0?'出发前':'第 '+state.day+' 天';$('signal').textContent=end?'已结束':n.signal;
+ stats();drawPack();drawParty();showDay();showCollection();
+ let sc=$('scene'),ch=$('choices'),en=$('end');sc.replaceChildren();ch.replaceChildren();en.replaceChildren();
+ if(end){sc.classList.add('hidden');ch.classList.add('hidden');en.classList.remove('hidden');en.className='ending';en.append(el('div','caps','结局档案 '+String(Object.keys(E).indexOf(state.end)+1).padStart(2,'0')+' / 09'),el('h2','',end.title));for(let p of end.text.split('\n'))en.append(el('p','',p));en.append(noteBlock(end.note));let rec='走到第 '+state.day+' 天 · '+state.step+' 次决定 · 已收集 '+archive.size+'/9 结局';if(state.flags.litter)rec+=' · 曾遗留垃圾';if(state.flags.tampered)rec+=' · 曾考虑不当处理遗留物';en.append(el('div','record',rec));let b=el('button','primary','再次进入这个故事');b.onclick=()=>begin(false);en.append(b);return}
+ sc.classList.remove('hidden');ch.classList.remove('hidden');en.classList.add('hidden');if(state.log.length){let h=state.log.at(-1);sc.append(el('div','notice','上一步：'+h.reply+'　｜　'+summarize(h.delta)))}
+ sc.append(el('div','location',n.phase),el('h2','',n.title));let ts=typeof n.text==='function'?n.text(state):n.text;for(let p of ts)sc.append(el('p','',p));sc.append(noteBlock(n.note));ch.append(el('div','caps','做出一个决定'));
+ n.choices.forEach((c,i)=>{let b=el('button','decision');b.type='button';let label=el('div','',c.text);if(c.hint)label.append(el('small','',c.hint));b.append(el('span','',String(i+1)),label);let unavailable=c.need&&!c.need(state);if(unavailable){b.disabled=true;label.append(el('small','','当前物资不满足这个选项'))}b.onclick=()=>choose(i);ch.append(b)});
+}
+function choose(i){let t=transition(state,i);if(!t)return;state=t;if(state.end){archive.add(state.end);set(UNLOCK,[...archive])}set(SAVE,state);render();if(window.innerWidth<=850)requestAnimationFrame(()=>$('stats').scrollIntoView({block:'start',behavior:'auto'}));else window.scrollTo({top:0,behavior:'auto'})}
+function modal(title){$('modalTitle').textContent=title;$('modalBody').replaceChildren();let m=$('modal');if(!m.open)m.showModal();return $ ('modalBody')}
+$('collection').onclick=()=>{let b=modal('结局档案 '+archive.size+'/9'),grid=el('div','archivegrid');for(let [i,k] of Object.keys(E).entries()){let active=archive.has(k);let d=el('div','archivecard'+(!active?' locked':''));d.append(el('div','caps','档案 '+String(i+1).padStart(2,'0')),el('b','',active?E[k].title:'尚未解锁'));grid.append(d)}b.append(grid)};
+$('journal').onclick=()=>{let b=modal('行程记录');if(!state.log.length){b.append(el('p','','你还没有作出选择。'));return}for(let h of state.log){let d=el('div','history');d.append(el('div','caps',(h.day?'第 '+h.day+' 天':'山下')+' · '+h.title),el('div','',h.choice),el('div','',h.reply),el('div','res',summarize(h.delta)));b.append(d)}};
+$('about').onclick=()=>{let b=modal('资料与创作说明');b.append(el('p','','新版把故事扩展为山下准备、林线、山梁、营地、变天、救助与归途的多日旅程。真实地名：鳌山、水窝子、2800营地、白云峡、核桃坪、南天门、大爷海。大爷海是高山湖泊；历史报道中附近接待站曾是求援的重要地点。现实开放和救援情况不固定，不能把它当作安全保证。游戏里地名、顺序和时间均经过文学改编，章节点不是路线图。'));b.append(el('p','','情节灵感：2021年伤者在营地与同伴分离、改变等待地点后与救援错过、过路山友留下物资和再求救的报道；山谷幸存者经历；2024年核桃坪附近发现遇难者及林中遇见野生动物的报道；2025年遇险少年讲述充电宝受冻、丢失食物等。角色、冻红牛事件、选择与结果均为虚构。'));let ul=el('ul');for(let [name,url] of [['神秘园：鳌太山顶被困故事（视频介绍）','https://www.bilibili.com/list/87670515?bvid=BV15RsnzYEYv&oid=115428655369457'],['神秘园：鳌太山谷被困故事（视频介绍）','https://www.bilibili.com/list/87670515?bvid=BV1gMkZBHEEh&oid=115523580857337'],['2021年《鳌太生死结》实地调查','https://www.huxiu.com/article/477415.html'],['2021年搜救队报道：营地分离与失温','https://www.jfdaily.com/wx/detail.do?id=413846'],['《鳌太线劫后余生》口述','https://m.thepaper.cn/newsDetail_forward_12785603'],['央广网：鳌太穿越拉锯战','https://news.cnr.cn/native/gd/20250716/t20250716_527265556.shtml'],['核桃坪附近遗体发现及山谷事件报道','https://cbgc.scol.com.cn/news/5378313'],['秦岭保护管理机构：禁穿及生态警示','https://xaqlbhj.xa.gov.cn/xwdt/qldt/2010522311248584706.html']]){let li=el('li'),a=el('a','',name);a.href=url;a.target='_blank';a.rel='noopener';li.append(a);ul.append(li)}b.append(ul,el('p','','游戏中的资源数值、事件时间和道具用途均为抽象虚构，不是户外装备清单、医疗或生存指导。真实遇险请立即联系专业救援。'))};
+$('close').onclick=()=>$('modal').close();$('start').onclick=()=>begin(false);$('resume').onclick=()=>begin(true);$('cover').onclick=()=>showCover();$('restart').onclick=()=>{if(state.end||state.step===0||confirm('放弃当前进度，重新开始？'))begin(false)};
+document.addEventListener('keydown',e=>{if(!$('play').classList.contains('hidden')&&!state.end&&!e.repeat&&!$('modal').open&&/^[1-4]$/.test(e.key)&&e.target.tagName!=='BUTTON')choose(Number(e.key)-1)});
+$('introArt').innerHTML=art('village');showCover();
+
+</script></body></html>
